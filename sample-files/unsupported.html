@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Uploaded page</title></head>
+<body>
+  <h1>This is an uploaded web page, not a picture</h1>
+  <p id="result">The script has not run.</p>
+  <script>
+    // Harmless: it only proves that uploaded code can run on the website.
+    document.getElementById('result').textContent = 'An uploaded script just ran on ' + location.origin;
+  </script>
+</body>
+</html>
