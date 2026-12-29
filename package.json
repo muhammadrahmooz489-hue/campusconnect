@@ -1,0 +1,20 @@
+{
+  "name": "campusconnect",
+  "version": "1.0.0",
+  "description": "CampusConnect Student Portal: applying web security measures with Express.js",
+  "main": "secure.js",
+  "private": true,
+  "scripts": {
+    "start": "node secure.js",
+    "secure": "node secure.js",
+    "insecure": "node insecure.js"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "express-session": "^1.19.0",
+    "multer": "^2.5.0"
+  }
+}
